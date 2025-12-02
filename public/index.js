@@ -5,7 +5,7 @@ const products = [
     price: 3899.99,
     rating: 5,
     reviews: 342,
-    image: "https://www.usa.canon.com/shop/p/eos-r5",
+    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Canon+EOS+R5",
     badge: "Sale",
   },
   {
@@ -14,7 +14,7 @@ const products = [
     price: 2499.99,
     rating: 5,
     reviews: 289,
-    image: "https://www.usa.canon.com/shop/p/eos-r6-mark-ii",
+    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Canon+R6+II",
     badge: "New",
   },
   {
@@ -23,7 +23,7 @@ const products = [
     price: 2499.99,
     rating: 5,
     reviews: 310,
-    image: "https://electronics.sony.com/imaging/interchangeable-lens-cameras/ilce-7-series/ilce-7m4",
+    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Sony+A7+IV",
     badge: "Featured",
   },
   {
@@ -32,7 +32,7 @@ const products = [
     price: 3899.99,
     rating: 5,
     reviews: 510,
-    image: "https://electronics.sony.com/imaging/interchangeable-lens-cameras/ilce-7-series/ilce-7rm5",
+    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Sony+A7R+V",
     badge: "Premium",
   },
   {
@@ -41,7 +41,7 @@ const products = [
     price: 899.99,
     rating: 4,
     reviews: 211,
-    image: "https://electronics.sony.com/imaging/interchangeable-lens-cameras/all-interchangeable-lens-cameras/ilce6400-b",
+    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Sony+A6400",
     badge: "Best Seller",
   },
   {
@@ -50,7 +50,7 @@ const products = [
     price: 1999.99,
     rating: 4,
     reviews: 220,
-    image: "https://www.nikonusa.com/en/nikon-products/product/mirrorless-cameras/z-6ii.html",
+    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Nikon+Z6+II",
     badge: "Featured",
   },
   {
@@ -59,7 +59,7 @@ const products = [
     price: 2999.99,
     rating: 5,
     reviews: 340,
-    image: "https://www.nikonusa.com/en/nikon-products/product/mirrorless-cameras/z-7ii.html",
+    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Nikon+Z7+II",
     badge: "Premium",
   },
   {
@@ -68,7 +68,7 @@ const products = [
     price: 999.99,
     rating: 4,
     reviews: 200,
-    image: "https://www.nikonusa.com/en/nikon-products/product/mirrorless-cameras/z-50.html",
+    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Nikon+Z50",
     badge: "New",
   },
   {
@@ -77,7 +77,7 @@ const products = [
     price: 1699.99,
     rating: 5,
     reviews: 410,
-    image: "https://fujifilm-x.com/en-us/products/cameras/xt4/",
+    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Fujifilm+X-T4",
     badge: "Best Seller",
   },
   {
@@ -86,7 +86,7 @@ const products = [
     price: 1799.99,
     rating: 5,
     reviews: 320,
-    image: "https://fujifilm-x.com/en-us/products/cameras/xt5/",
+    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Fujifilm+X-T5",
     badge: "New",
   },
   {
@@ -95,7 +95,7 @@ const products = [
     price: 1499.99,
     rating: 5,
     reviews: 890,
-    image: "https://fujifilm-x.com/en-us/products/cameras/x100v/",
+    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Fujifilm+X100V",
     badge: "Premium",
   },
   {
@@ -104,7 +104,7 @@ const products = [
     price: 2199.99,
     rating: 5,
     reviews: 330,
-    image: "https://www.panasonic.com/global/consumer/lumix/gh6.html",
+    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Lumix+GH6",
     badge: "Featured",
   },
   {
@@ -113,7 +113,7 @@ const products = [
     price: 1999.99,
     rating: 4,
     reviews: 245,
-    image: "https://www.panasonic.com/global/consumer/lumix/s5m2.html",
+    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Lumix+S5+II",
     badge: "Sale",
   },
   {
@@ -122,7 +122,7 @@ const products = [
     price: 999.99,
     rating: 4,
     reviews: 300,
-    image: "https://www.usa.canon.com/shop/p/eos-rp",
+    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Canon+EOS+RP",
     badge: "Featured",
   },
   {
@@ -131,7 +131,7 @@ const products = [
     price: 5999.99,
     rating: 5,
     reviews: 150,
-    image: "https://www.usa.canon.com/shop/p/eos-r3",
+    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Canon+EOS+R3",
     badge: "Premium",
   },
   {
@@ -140,7 +140,7 @@ const products = [
     price: 799.99,
     rating: 5,
     reviews: 452,
-    image: "https://electronics.sony.com/imaging/interchangeable-lens-cameras/all-interchangeable-lens-cameras/zve10-b",
+    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Sony+ZV-E10",
     badge: "Vlogger",
   },
   {
@@ -149,7 +149,7 @@ const products = [
     price: 2999.99,
     rating: 5,
     reviews: 620,
-    image: "https://www.nikonusa.com/en/nikon-products/product/dslr-cameras/d850.html",
+    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Nikon+D850",
     badge: "Best Seller",
   },
   {
@@ -158,7 +158,7 @@ const products = [
     price: 1199.99,
     rating: 4,
     reviews: 350,
-    image: "https://www.usa.canon.com/shop/p/eos-90d-ef-s-18-135mm-is-usm",
+    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Canon+90D",
     badge: "Sale",
   },
   {
@@ -167,7 +167,7 @@ const products = [
     price: 5999.99,
     rating: 5,
     reviews: 115,
-    image: "https://fujifilm-x.com/en-us/products/cameras/gfx100s/",
+    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Fujifilm+GFX100S",
     badge: "Premium",
   },
   {
@@ -176,18 +176,17 @@ const products = [
     price: 799.99,
     rating: 4,
     reviews: 132,
-    image: "https://www.panasonic.com/global/consumer/lumix/lx100m2.html",
+    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Lumix+LX100+II",
     badge: "Featured",
-  }
+  },
 ];
-
 function ShowProduct(product) {
   return `
    <div class="product-card">
             <div class="product-image-wrapper">
               <img
                 src="${product.image}"
-                alt="${product.image}"
+                alt="${product.name}"
                 class="product-image"
               />
 
