@@ -402,7 +402,7 @@
     padding: 10px;
     background: white;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    display: none;
+    /* display: block; */
   }
 
   .search-box.active {
@@ -429,6 +429,20 @@
   .nav-mobile .nav-link:last-child {
     border-bottom: none;
   }
+}
+.nav-mobile {
+  display: none;
+  flex-direction: column;
+  animation: fadeIn 0.3s ease;
+}
+
+.nav-mobile.active {
+  display: flex;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 @media (max-width: 480px) {

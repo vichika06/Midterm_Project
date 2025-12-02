@@ -1,56 +1,184 @@
 const products = [
   {
-    id:1,
+    id: 1,
     name: "Canon EOS R5",
     price: 3899.99,
-    originalPrice: 4299.99,
     rating: 5,
     reviews: 342,
-    image: "/assets/2b1f6cdecc2c05ebf6694bc8260f4ddc.jpg",
+    image: "https://www.usa.canon.com/shop/p/eos-r5",
     badge: "Sale",
   },
   {
-     id:2,
-    name: "Sony A7 IV",
+    id: 2,
+    name: "Canon EOS R6 Mark II",
     price: 2499.99,
     rating: 5,
     reviews: 289,
-    image: "/assets/sonya7iv.jpg",
+    image: "https://www.usa.canon.com/shop/p/eos-r6-mark-ii",
     badge: "New",
   },
   {
-     id:3,
-    name: "Nikon Z9",
-    price: 5499.99,
+    id: 3,
+    name: "Sony A7 IV",
+    price: 2499.99,
     rating: 5,
-    reviews: 156,
-    image: "/assets/nikonz9.jpg",
+    reviews: 310,
+    image: "https://electronics.sony.com/imaging/interchangeable-lens-cameras/ilce-7-series/ilce-7m4",
+    badge: "Featured",
   },
   {
-     id:4,
-    name: "Fujifilm X-T5",
-    price: 1699.99,
-    rating: 4,
-    reviews: 218,
-    image: "/assets/fujixt5.jpg",
-  },
-  {
-     id:5,
-    name: "Leica M11",
-    price: 8995.99,
+    id: 4,
+    name: "Sony A7R V",
+    price: 3899.99,
     rating: 5,
-    reviews: 87,
-    image: "/assets/leicam11.jpg",
+    reviews: 510,
+    image: "https://electronics.sony.com/imaging/interchangeable-lens-cameras/ilce-7-series/ilce-7rm5",
     badge: "Premium",
   },
   {
-     id:6,
-    name: "Olympus OM-1",
-    price: 2199.99,
+    id: 5,
+    name: "Sony A6400",
+    price: 899.99,
     rating: 4,
-    reviews: 134,
-    image: "/assets/olympusom1.jpg",
+    reviews: 211,
+    image: "https://electronics.sony.com/imaging/interchangeable-lens-cameras/all-interchangeable-lens-cameras/ilce6400-b",
+    badge: "Best Seller",
   },
+  {
+    id: 6,
+    name: "Nikon Z6 II",
+    price: 1999.99,
+    rating: 4,
+    reviews: 220,
+    image: "https://www.nikonusa.com/en/nikon-products/product/mirrorless-cameras/z-6ii.html",
+    badge: "Featured",
+  },
+  {
+    id: 7,
+    name: "Nikon Z7 II",
+    price: 2999.99,
+    rating: 5,
+    reviews: 340,
+    image: "https://www.nikonusa.com/en/nikon-products/product/mirrorless-cameras/z-7ii.html",
+    badge: "Premium",
+  },
+  {
+    id: 8,
+    name: "Nikon Z50",
+    price: 999.99,
+    rating: 4,
+    reviews: 200,
+    image: "https://www.nikonusa.com/en/nikon-products/product/mirrorless-cameras/z-50.html",
+    badge: "New",
+  },
+  {
+    id: 9,
+    name: "Fujifilm X-T4",
+    price: 1699.99,
+    rating: 5,
+    reviews: 410,
+    image: "https://fujifilm-x.com/en-us/products/cameras/xt4/",
+    badge: "Best Seller",
+  },
+  {
+    id: 10,
+    name: "Fujifilm X-T5",
+    price: 1799.99,
+    rating: 5,
+    reviews: 320,
+    image: "https://fujifilm-x.com/en-us/products/cameras/xt5/",
+    badge: "New",
+  },
+  {
+    id: 11,
+    name: "Fujifilm X100V",
+    price: 1499.99,
+    rating: 5,
+    reviews: 890,
+    image: "https://fujifilm-x.com/en-us/products/cameras/x100v/",
+    badge: "Premium",
+  },
+  {
+    id: 12,
+    name: "Panasonic Lumix GH6",
+    price: 2199.99,
+    rating: 5,
+    reviews: 330,
+    image: "https://www.panasonic.com/global/consumer/lumix/gh6.html",
+    badge: "Featured",
+  },
+  {
+    id: 13,
+    name: "Panasonic Lumix S5 II",
+    price: 1999.99,
+    rating: 4,
+    reviews: 245,
+    image: "https://www.panasonic.com/global/consumer/lumix/s5m2.html",
+    badge: "Sale",
+  },
+  {
+    id: 14,
+    name: "Canon EOS RP",
+    price: 999.99,
+    rating: 4,
+    reviews: 300,
+    image: "https://www.usa.canon.com/shop/p/eos-rp",
+    badge: "Featured",
+  },
+  {
+    id: 15,
+    name: "Canon EOS R3",
+    price: 5999.99,
+    rating: 5,
+    reviews: 150,
+    image: "https://www.usa.canon.com/shop/p/eos-r3",
+    badge: "Premium",
+  },
+  {
+    id: 16,
+    name: "Sony ZV-E10",
+    price: 799.99,
+    rating: 5,
+    reviews: 452,
+    image: "https://electronics.sony.com/imaging/interchangeable-lens-cameras/all-interchangeable-lens-cameras/zve10-b",
+    badge: "Vlogger",
+  },
+  {
+    id: 17,
+    name: "Nikon D850",
+    price: 2999.99,
+    rating: 5,
+    reviews: 620,
+    image: "https://www.nikonusa.com/en/nikon-products/product/dslr-cameras/d850.html",
+    badge: "Best Seller",
+  },
+  {
+    id: 18,
+    name: "Canon EOS 90D",
+    price: 1199.99,
+    rating: 4,
+    reviews: 350,
+    image: "https://www.usa.canon.com/shop/p/eos-90d-ef-s-18-135mm-is-usm",
+    badge: "Sale",
+  },
+  {
+    id: 19,
+    name: "Fujifilm GFX100S",
+    price: 5999.99,
+    rating: 5,
+    reviews: 115,
+    image: "https://fujifilm-x.com/en-us/products/cameras/gfx100s/",
+    badge: "Premium",
+  },
+  {
+    id: 20,
+    name: "Panasonic Lumix LX100 II",
+    price: 799.99,
+    rating: 4,
+    reviews: 132,
+    image: "https://www.panasonic.com/global/consumer/lumix/lx100m2.html",
+    badge: "Featured",
+  }
 ];
 
 function ShowProduct(product) {
@@ -59,7 +187,7 @@ function ShowProduct(product) {
             <div class="product-image-wrapper">
               <img
                 src="${product.image}"
-                alt="Product Name"
+                alt="${product.image}"
                 class="product-image"
               />
 
@@ -101,15 +229,14 @@ function ShowProduct(product) {
   `;
 }
 
-function search(pro , search){
-
-}
 
 function loadProducts() {
   const productGrid = document.getElementById("productsGrid");
-  if (productsGrid) {
+
+  if (productGrid) {
     productGrid.innerHTML = products
-      .map((product) => ShowProduct(product))
+      .slice(0, 6)   // show first 6 items
+      .map(product => ShowProduct(product))
       .join("");
   }
 }

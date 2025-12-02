@@ -8,15 +8,6 @@ function search(productsList, searchTerm) {
   );
 }
 
-function loadProducts() {
-  const productGrid = document.getElementById("productsGrid");
-  if (productGrid) {
-    productGrid.innerHTML = products
-      .map((product) => ShowProduct(product))
-      .join("");
-  }
-}
-
 // Show search modal with results
 function showSearchModal(searchedProducts) {
   const modal = document.getElementById("searchModal");
@@ -106,28 +97,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-//   // Close modal when clicking outside
-//   document.getElementById("searchModal").addEventListener("click", (e) => {
-//     if (e.target.id === "searchModal") {
-//       closeSearchModal();
-//     }
-//   });
-
-
-
-  // Mobile menu toggle
-  const mobileMenuBtn = document.getElementById("mobileMenuBtn");
-  const mobileNav = document.getElementById("mobileNav");
-
-  if (mobileMenuBtn && mobileNav) {
-    mobileMenuBtn.addEventListener("click", () => {
-      mobileNav.classList.toggle("active");
-    });
-
-    document.querySelectorAll(".nav-mobile .nav-link").forEach((link) => {
-      link.addEventListener("click", () => {
-        mobileNav.classList.remove("active");
-      });
-    });
-  }
 });

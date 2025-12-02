@@ -88,6 +88,10 @@ body {
   padding: 8px 12px;
   width: 200px;
   border-radius: 5px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
 .search-box.show {
   display: block;
 }
