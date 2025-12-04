@@ -1,11 +1,22 @@
+const assets = [
+  "assets/2b1f6cdecc2c05ebf6694bc8260f4ddc.jpg",
+  "assets/bg2.jpg",
+  "assets/bg3.jpg",
+  "assets/fujixt5.jpg",
+  "assets/leicam11.jpg",
+  "assets/nikonz9.jpg",
+  "assets/olympusom1.jpg",
+  "assets/sonya7iv.jpg"
+];
+
 const products = [
   {
     id: 1,
     name: "Canon EOS R5",
     price: 3899.99,
     rating: 5,
-    reviews: 342,
-    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Canon+EOS+R5",
+    reviews: 128,
+    image: assets[0],
     badge: "Sale",
   },
   {
@@ -13,17 +24,17 @@ const products = [
     name: "Canon EOS R6 Mark II",
     price: 2499.99,
     rating: 5,
-    reviews: 289,
-    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Canon+R6+II",
+    reviews: 220,
+    image: assets[1],
     badge: "New",
   },
   {
     id: 3,
     name: "Sony A7 IV",
     price: 2499.99,
-    rating: 5,
-    reviews: 310,
-    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Sony+A7+IV",
+    rating: 4,
+    reviews: 190,
+    image: assets[2],
     badge: "Featured",
   },
   {
@@ -31,8 +42,8 @@ const products = [
     name: "Sony A7R V",
     price: 3899.99,
     rating: 5,
-    reviews: 510,
-    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Sony+A7R+V",
+    reviews: 128,
+    image: assets[3],
     badge: "Premium",
   },
   {
@@ -40,8 +51,8 @@ const products = [
     name: "Sony A6400",
     price: 899.99,
     rating: 4,
-    reviews: 211,
-    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Sony+A6400",
+    reviews: 320,
+    image: assets[4],
     badge: "Best Seller",
   },
   {
@@ -49,8 +60,8 @@ const products = [
     name: "Nikon Z6 II",
     price: 1999.99,
     rating: 4,
-    reviews: 220,
-    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Nikon+Z6+II",
+    reviews: 124,
+    image: assets[5],
     badge: "Featured",
   },
   {
@@ -58,8 +69,8 @@ const products = [
     name: "Nikon Z7 II",
     price: 2999.99,
     rating: 5,
-    reviews: 340,
-    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Nikon+Z7+II",
+    reviews: 160,
+    image: assets[6],
     badge: "Premium",
   },
   {
@@ -67,17 +78,17 @@ const products = [
     name: "Nikon Z50",
     price: 999.99,
     rating: 4,
-    reviews: 200,
-    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Nikon+Z50",
+    reviews: 230,
+    image: assets[7],
     badge: "New",
   },
   {
     id: 9,
     name: "Fujifilm X-T4",
     price: 1699.99,
-    rating: 5,
-    reviews: 410,
-    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Fujifilm+X-T4",
+    rating: 4,
+    reviews: 210,
+    image: assets[0],
     badge: "Best Seller",
   },
   {
@@ -85,8 +96,8 @@ const products = [
     name: "Fujifilm X-T5",
     price: 1799.99,
     rating: 5,
-    reviews: 320,
-    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Fujifilm+X-T5",
+    reviews: 198,
+    image: assets[1],
     badge: "New",
   },
   {
@@ -94,92 +105,93 @@ const products = [
     name: "Fujifilm X100V",
     price: 1499.99,
     rating: 5,
-    reviews: 890,
-    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Fujifilm+X100V",
+    reviews: 450,
+    image: assets[2],
     badge: "Premium",
   },
   {
     id: 12,
-    name: "Panasonic Lumix GH6",
+    name: "Panasonic Lumix GH5",
     price: 2199.99,
-    rating: 5,
-    reviews: 330,
-    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Lumix+GH6",
+    rating: 4,
+    reviews: 188,
+    image: assets[3],
     badge: "Featured",
   },
   {
     id: 13,
-    name: "Panasonic Lumix S5 II",
-    price: 1999.99,
-    rating: 4,
-    reviews: 245,
-    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Lumix+S5+II",
-    badge: "Sale",
-  },
-  {
-    id: 14,
-    name: "Canon EOS RP",
-    price: 999.99,
-    rating: 4,
-    reviews: 300,
-    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Canon+EOS+RP",
-    badge: "Featured",
-  },
-  {
-    id: 15,
-    name: "Canon EOS R3",
-    price: 5999.99,
-    rating: 5,
-    reviews: 150,
-    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Canon+EOS+R3",
-    badge: "Premium",
-  },
-  {
-    id: 16,
-    name: "Sony ZV-E10",
-    price: 799.99,
-    rating: 5,
-    reviews: 452,
-    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Sony+ZV-E10",
-    badge: "Vlogger",
-  },
-  {
-    id: 17,
-    name: "Nikon D850",
-    price: 2999.99,
-    rating: 5,
-    reviews: 620,
-    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Nikon+D850",
-    badge: "Best Seller",
-  },
-  {
-    id: 18,
     name: "Canon EOS 90D",
     price: 1199.99,
     rating: 4,
     reviews: 350,
-    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Canon+90D",
+    image: assets[4],
     badge: "Sale",
   },
   {
-    id: 19,
+    id: 14,
+    name: "Canon EOS Rebel T8i",
+    price: 899.99,
+    rating: 4,
+    reviews: 290,
+    image: assets[5],
+    badge: "New",
+  },
+  {
+    id: 15,
     name: "Fujifilm GFX100S",
     price: 5999.99,
     rating: 5,
     reviews: 115,
-    image: "https://via.placeholder.com/400x400/2c3e50/ffffff?text=Fujifilm+GFX100S",
+    image: assets[6],
     badge: "Premium",
   },
   {
-    id: 20,
-    name: "Panasonic Lumix LX100 II",
-    price: 799.99,
+    id: 16,
+    name: "Leica M11",
+    price: 8999.99,
+    rating: 5,
+    reviews: 80,
+    image: assets[7],
+    badge: "Premium",
+  },
+  {
+    id: 17,
+    name: "Olympus OM-1",
+    price: 2199.99,
     rating: 4,
-    reviews: 132,
-    image: "https://via.placeholder.com/400x400/34495e/ffffff?text=Lumix+LX100+II",
+    reviews: 145,
+    image: assets[0],
     badge: "Featured",
   },
+  {
+    id: 18,
+    name: "Sony A7 IV Kit",
+    price: 2799.99,
+    rating: 5,
+    reviews: 210,
+    image: assets[1],
+    badge: "Sale",
+  },
+  {
+    id: 19,
+    name: "Canon EOS R10",
+    price: 1099.99,
+    rating: 4,
+    reviews: 200,
+    image: assets[2],
+    badge: "New",
+  },
+  {
+    id: 20,
+    name: "Pentax K-3 Mark III",
+    price: 1999.99,
+    rating: 4,
+    reviews: 90,
+    image: assets[3],
+    badge: "Featured",
+  }
 ];
+
 function ShowProduct(product) {
   return `
    <div class="product-card">
@@ -197,10 +209,10 @@ function ShowProduct(product) {
                   : ""
               }
 
-              <button class="add-to-cart-btn" aria-label="Add to cart">
+             <button class="add-to-cart-btn addCartBtn"  aria-label="Add to cart"  data-id="${product.id}">
                 <i class="fa-solid fa-cart-arrow-down"></i>
               </button>
-            </div>
+            </div> 
 
             <div class="product-info">
               <h3 class="product-name">${product.name}</h3>
@@ -234,15 +246,32 @@ function loadProducts() {
 
   if (productGrid) {
     productGrid.innerHTML = products
-      .slice(0, 6)   // show first 6 items
+      .slice(0, 6) 
       .map(product => ShowProduct(product))
       .join("");
   }
 }
 
-// Initialize on page load
+const cart = []; // just store in memory
+
+let cartCount = 0;
+function setupAddToCart() {
+  const buttons = document.querySelectorAll(".addCartBtn");
+  const cartBadge = document.querySelector(".cart-badge");
+
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      cartCount++;
+      cartBadge.textContent = cartCount;
+    });
+  });
+}
+
+
+
 document.addEventListener("DOMContentLoaded", () => {
   loadProducts();
+  updateCartBadge();
 });
 
 
